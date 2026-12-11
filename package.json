@@ -12,7 +12,7 @@
   "author": "Arijit Das",
   "license": "ISC",
   "dependencies": {
-    "mongodb": "^6.5.0",
+    "mongodb": "^7.9.0",
     "prompt-sync": "^4.2.0"
   }
 }
